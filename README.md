@@ -74,4 +74,5 @@ dotnet publish -c Release -r win-x64 --self-contained true -o publish
 
 MIT License，见 [LICENSE](LICENSE)。
 
-（注：一部分内容由吴迪AI提供----吗？当然不是，我只是想要搞怪）
+（注：一部分内容由吴迪AI提供----吗？当然不是，我只是想要搞怪。但是在声音录制麦克风声音的时候可能有异常，这个降噪是我一直没有处理好的，还有很多的不足，所以说也希望大家可以参与开发进行修改和调整）
+（But there might be some issues when recording microphone sound. I haven't really figured out the noise reduction yet, and there are still a lot of shortcomings. So I hope everyone can join in on the development to make adjustments and improvements.）
