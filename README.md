@@ -74,4 +74,4 @@ dotnet publish -c Release -r win-x64 --self-contained true -o publish
 
 MIT License，见 [LICENSE](LICENSE)。
 
-> （注：部分内容由豆包 AI 生成）
+（注：一部分内容由吴迪AI提供----吗？当然不是，我只是想要搞怪）
