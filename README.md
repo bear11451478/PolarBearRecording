@@ -39,7 +39,7 @@ dotnet build
 
 ```
 PolarBearRecording/                 # 解决方案文件夹（Git 仓库根）
-├─ PolarBearRecording.sln
+├─ PolarBearRecording.slnx
 ├─ PolarBearRecording/
 │   ├─ PolarBearRecording.csproj   # 工程文件与 NuGet 引用
 │   ├─ Program.cs                  # 程序入口
@@ -62,7 +62,7 @@ PolarBearRecording/                 # 解决方案文件夹（Git 仓库根）
 dotnet publish -c Release -r win-x64 --self-contained true -o publish
 ```
 
-`publish` 文件夹里就是第二张图那样的 exe + 依赖 DLL，将整个文件夹压缩为 `PolarBearRecording-v1.0-win-x64.zip`，上传到 GitHub 仓库的 **Releases** 附件中。
+`publish` 文件夹里是 exe + 依赖 DLL，将整个文件夹压缩为 `PolarBearRecording-v1.0-win-x64.zip`，上传到 GitHub 仓库的 **Releases** 附件中。
 
 ## 说明
 
